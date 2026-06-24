@@ -1,0 +1,10 @@
+Segment,customers,avg_revenue,avg_orders,avg_recency,total_rev
+Champions,979,455.79,15.41,63.06,446218.37
+Loyal Customers,671,98.75,3.37,166.64,66264.27
+At Risk,661,46.97,1.66,390.59,31048.7
+Cannot Lose Them,277,64.43,1.0,559.58,17847.45
+Hibernating,288,46.57,1.35,607.59,13411.67
+Needs Attention,577,22.26,1.0,412.51,12845.61
+Recent Customers,388,30.38,1.0,95.29,11787.71
+Potential Loyalists,407,12.65,1.44,172.86,5147.92
+Lost,189,11.04,1.0,616.92,2085.66
